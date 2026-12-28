@@ -2020,6 +2020,14 @@
     "featured": false
   },
   {
+    "name": "SDETdojo",
+    "url": "https://sdetdojo.in/tools.html",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "17 free zero-login browser QA tools including SQLite WASM sandbox, JSON diff, JWT decoder, regex tester, and SDET interview prep guides.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
